@@ -36,7 +36,7 @@ A simple and robust Todo application built with React that allows you to manage 
    ```
 2. **Navigate into the Project Directory**
    ```bash
-   cd react-todo-app
+   cd TODO APP
    ```
 3. **Install Dependencies**
    ```bash
@@ -69,10 +69,14 @@ A simple and robust Todo application built with React that allows you to manage 
 ```plaintext
 react-todo-app/
 ├── public/
-│   └── index.html
+    ├── favicon icon
+    ├── index.html
+    ├── manifest.json
+│   
 ├── src/
 │   ├── assets/
-│   │   └── delete.png
+        ├── delete.png
+│   │   ├── back_image.png
 │   ├── components/
 │   │   ├── AddTaskDialog.jsx
 │   │   ├── DarkModeToggle.jsx
@@ -93,7 +97,10 @@ react-todo-app/
 │   │   └── Tag.css
 │   ├── App.css
 │   └── App.jsx
+├── .gitignore
 ├── package.json
+├── package-lock.json
+├── vite.config.js
 └── README.md
 ```
 
