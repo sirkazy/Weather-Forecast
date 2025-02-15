@@ -129,8 +129,9 @@ Distributed under the MIT License. See the [LICENSE](LICENSE) file for more info
 
 ## Contact
 
-Your Name - [your.email@example.com](mailto:your.email@example.com)  
-Project Link: [https://github.com/yourusername/react-todo-app](https://github.com/yourusername/react-todo-app)
+Your Name - oladokuntioluwanimi@gmail.com
+Project Link: https://github.com/sirkazy/ToDo-App
+Netlify project Link : kazy-todo-task.netlify.app
 
 ---
 
