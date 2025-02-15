@@ -1,4 +1,4 @@
-# React Todo App
+# Todo App
 
 A simple and robust Todo application built with React that allows you to manage your tasks, view detailed information, search/filter tasks, and toggle between light and dark modes. The app fetches initial tasks from an external API and stores user data in local storage for persistence.
 
@@ -137,9 +137,7 @@ Distributed under the MIT License. See the [LICENSE](LICENSE) file for more info
 ## Contact
 
 Your Name - oladokuntioluwanimi@gmail.com
-Project Link: https://github.com/sirkazy/ToDo-App
-Netlify project Link : kazy-todo-task.netlify.app
+Github Project Link: https://github.com/sirkazy/ToDo-App
+Netlify Project Link : kazy-todo-task.netlify.app
 
 ---
-
-Feel free to update the repository links, contact details, and other sections as needed for your project. Enjoy building your React Todo App!
