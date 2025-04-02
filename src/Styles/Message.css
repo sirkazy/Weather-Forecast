@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Hanken+Grotesk&display=swap');
+.message{
+    display: flex;
+    margin-bottom: 15px;
+}
+.messageContent{
+    max-width: 80%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.messageContent .text-content{
+    background: #FFFFFF;
+    padding: 10px 15px;
+    border-radius: 0px 25px 25px 25px;
+    max-width: max-content;
+    font-family: 'Hanken Grotesk';
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0%; 
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    position: relative;
+}
+.messageContent .text-content div{
+    align-self: flex-end;
+}
+.messageContent .text-content p{
+    font-family: 'Hanken Grotesk';
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #838383;
+}
+.messageContent .text-content span{
+    font-family: 'Hanken Grotesk';
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    margin-bottom: 5px;
+}
+
+.owner{
+    flex-direction: row-reverse;
+}
+.owner .messageContent{
+    align-items: flex-end;
+}
+.owner .messageContent .text-content{
+    background-color: #007BFF;
+    color: #FFFFFF;
+    padding: 10px 15px;
+    border-radius: 25px 0px 25px 25px;
+    font-family: 'Hanken Grotesk';
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+.owner .messageContent .text-content p{
+    color: #F6F6F6;
+}
+

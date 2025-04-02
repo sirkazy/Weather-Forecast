@@ -1,64 +1,42 @@
-// src/App.jsx
-import React, { useState, useEffect } from "react";
-import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
-import Homepage from "./components/Homepage";
-import TaskDetail from "./components/TaskDetail";
-import DarkModeToggle from "./components/DarkModeToggle";
+import React, { useState, useEffect, useContext } from "react";
 import "./App.css";
+import Login from "./pages/Login";
+import SignUp from "./pages/SignUp";
+import Home from "./pages/Home";
+import {BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
+import { AuthContext } from "./AuthContext";
+import { ClipLoader } from "react-spinners";
+import Call from "./components/Call";
 
 const App = () => {
-  const [tasks, setTasks] = useState(() => {
-    // Load from local storage or default to empty
-    const savedTasks = localStorage.getItem("tasks");
-    return savedTasks ? JSON.parse(savedTasks) : [];
-  });
-
-  const [darkMode, setDarkMode] = useState(() => {
-    return localStorage.getItem("darkMode") === "true";
-  }); 
+  const {currentUser} = useContext(AuthContext);
+  const [isLoading,setIsLoading] = useState(true)
 
   useEffect(() => {
-    localStorage.setItem("darkMode", darkMode);
-    document.body.classList.toggle("dark-mode", darkMode);
-  }, [darkMode]);
-
-  useEffect(() => {
-    const fetchTasks = async () => {
-      try {
-        if (tasks.length === 0) {
-          const response = await fetch("https://jsonplaceholder.typicode.com/todos");
-          if (!response.ok) throw new Error("Failed to fetch tasks");
-          const data = await response.json();
-          const formattedTasks = data.slice(0, 20).map((task) => ({
-            ...task,
-            status: task.completed ? "complete" : "incomplete", // Map completed to status
-          }));
-
-          setTasks(formattedTasks);
-          localStorage.setItem("tasks", JSON.stringify(formattedTasks));
-        }
-      } catch (error) {
-        console.error("Error fetching tasks:", error);
-      }
-    };
-    fetchTasks();
-  }, []);
-
-  useEffect(() => {
-    localStorage.setItem("tasks", JSON.stringify(tasks));
-  }, [tasks]);
+    setTimeout(() => setIsLoading(false), 3000);
+  },[])
 
   return (
-    <Router>
-      <div className={darkMode ? "dark" : ""}>
-        <DarkModeToggle darkMode={darkMode} setDarkMode={setDarkMode} />
+      <div className="App">
+        {isLoading ? <div 
+        style={{display:"flex",justifyContent:"center",alignItems:"center",height:"100vh"}}>
+          <ClipLoader color="#3498db" size={50} />
+          </div> :
+        <BrowserRouter>
         <Routes>
-          <Route path="/" element={<Homepage tasks={tasks} setTasks={setTasks} darkMode={darkMode} />} />
-          <Route path="/task/:taskId" element={<TaskDetail tasks={tasks} darkMode={darkMode} />} />
-        </Routes>
+          <Route path="/">
+          <Route index element={ currentUser ?
+            <Home/> : <Navigate to="/login"/>}
+            />
+          <Route path="login" element={<Login/>}/>
+          <Route path="signup" element={<SignUp/>}/>
+          <Route path="call" element={<Call/>}/>
+          </Route>
+          </Routes>
+          </BrowserRouter>
+}
       </div>
-    </Router>
   );
 };
 
-export default App;
+export default App; 

@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Hanken+Grotesk&display=swap');
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 70px;
+    overflow: hidden;
+    padding: 10px;
+}
+.navbar span{
+    font-weight: bold;
+    font-family: 'Hanken Grotesk';
+}
+/* .user-image{
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+}
+.user{
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+}
+.logout{
+    font-size: 10px;
+    width: 60px;
+    height: 20px;
+} */

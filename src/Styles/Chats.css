@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Hanken+Grotesk&display=swap');
+.chats .userInfo{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px;
+    gap: 10px;
+    align-items: center;
+    height: 63px;
+    border-bottom: 1px solid #F3F3F3;
+    margin-bottom: 34px;
+}
+.chats .userimage-chatinfo{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 23px;
+}
+.userInfo:hover{
+    background-color: #F9F9F9;
+}
+.userInfo img{
+    width: 50px;
+    height: 50px;
+    border-radius: 25px;
+    object-fit: cover;
+}
+.userChatInfo{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.userChatInfo span{
+    font-family: 'Hanken Grotesk';
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 18px;
+    letter-spacing: 0%;
+    
+}
+.userChatInfo p{
+    font-family: 'Hanken Grotesk';
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 12px;
+    letter-spacing: 0%;
+    align-self: flex-start;
+}
+.date-number{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 8px;
+}
+.date-number p{
+    font-family: 'Hanken Grotesk';
+    font-weight: 400px;
+    font-size: 12px;
+    line-height: 10px;
+    letter-spacing: 0%;
+}
+.date-number span{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 20px;
+    height: 20px;
+    gap: 9.5px;
+    padding: 9.5px;
+    border-radius: 50%;
+    background-color:#007BFF;
+    color: white;
+}

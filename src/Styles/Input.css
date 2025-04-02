@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Hanken+Grotesk&display=swap');
+
+.input{
+    height: 90px;
+    padding: 30px;
+    background: #F3F3F3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.input-sticker-send input{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 675px;
+    height: 50px;
+    border: none;
+    outline: none;
+    border-radius: 50px;
+    font-family: 'Hanken Grotesk';
+    font-weight: 300;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    padding: 30px;
+}
+.inputIcons{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.inputIcons img{
+    width: 30px;
+    height: 30px;
+}
+.inputIcons button{
+    background-color: purple;
+    color: white;
+    cursor: pointer;
+    border: none;
+    padding: 10px;
+}
+.add{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #FFFFFF;
+    width: 60px;
+    height: 60px;
+    gap: 10px;
+    border-radius: 50px;
+    padding: 3px;
+}
+.add img{
+    width: 20px;
+    height: 20px;
+    border-width: 0.5px;
+}
+.input-sticker-send{
+    display: flex;
+    position: relative;
+}
+.input-sticker-send .inputIcons{
+    position: absolute;
+    right: 40px;
+    top: 35px;
+}

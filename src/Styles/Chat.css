@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Hanken+Grotesk&display=swap');
+.chat{
+    flex: 2;
+}
+.chatInfo{
+    background-color: #F3F3F3;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    height: 70px;
+}
+
+.userimagename{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+.userimagename img{
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+}
+.userimagename span{
+    font-family: 'Hanken Grotesk';
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 0%;
+}
+.chatInfo span{
+    font-weight: bold;
+    font-size: 18px;
+}
+.chatIcons{
+    display: flex;
+    gap: 20px;
+}
+.chatIcons .search{
+    width: 25px;
+    height: 25px;
+}
+.chatIcons .phone{
+    width: 25px;
+    height: 25px;
+}
+.chatIcons img{
+    height: 30px;
+}
