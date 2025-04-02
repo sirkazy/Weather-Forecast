@@ -9,7 +9,7 @@ import { ClipLoader } from "react-spinners";
 import Call from "./components/Call";
 
 const App = () => {
-  const {currentUser} = useContext(AuthContext);
+  const {currentUser} = useContext(AuthContext) ?? {};
   const [isLoading,setIsLoading] = useState(true)
 
   useEffect(() => {
